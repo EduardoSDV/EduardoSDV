@@ -16,6 +16,9 @@ Shows club events on the Canvas dashboard and adds them to your calendar. A new 
 **[Notify](https://github.com/EduardoSDV/web-02-notify)** · Python, Flask, SQLAlchemy, SQLite<br>
 A notes app I started in high school. Notes are private to each account, and the tests check things like one user trying to reach another's note.
 
+**[Math Master](https://github.com/EduardoSDV/math-master)** · Python, Django, SymPy, Plotly<br>
+Solves equations, calculus and limits, and draws graphs. Typed math goes through a parser that never runs it as code, and the tests try to break that.
+
 **[Interactive 3D portfolio](https://github.com/EduardoSDV/web-01-3d-portfolio)** · Django, Three.js<br>
 A site you navigate by clicking objects on a 3D desk. It also works with a keyboard or without 3D.
 
