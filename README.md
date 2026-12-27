@@ -10,6 +10,9 @@ My part of a three-person operating systems project. It replaces round-robin sch
 **[Language models on a 4 GB laptop GPU](https://github.com/EduardoSDV/laptop-llm-benchmarks)** · Python, llama.cpp, Ollama<br>
 What limits local models on ordinary hardware. Ollama kept a third of two 4B models off the GPU by default, and loading them fully made them 38% and 25% faster. A 35B model fell from 21 to 12 tokens per second as the laptop heated up.
 
+**[Student dropout early warning](https://github.com/EduardoSDV/student-dropout-early-warning)** · Python, pandas, scikit-learn<br>
+How early can a college spot students who may drop out? With room to contact one student in five, a model reaches 38% of future dropouts at enrolment and a simple rule reaches 30%. After one semester, counting units passed works almost as well. [Read the report](https://eduardosdv.github.io/student-dropout-early-warning/).
+
 **[Club Calendar for Canvas](https://github.com/EduardoSDV/canvas-club-calendar)** · JavaScript, Chrome Extensions<br>
 Shows club events on the Canvas dashboard and adds them to your calendar. A new version of a project a friend and I made at HackUMass 2026.
 
