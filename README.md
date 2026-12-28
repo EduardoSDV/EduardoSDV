@@ -25,8 +25,8 @@ Shows club events on the Canvas dashboard and adds them to your calendar. A new 
 **[Interview practice app](https://github.com/EduardoSDV/LeetCode)** · Python, JavaScript, C++, Java, C<br>
 Runs and tests your answers to 200 LeetCode problems offline, in Python and C++. Every problem has a lesson, and you can step through Python code and watch the data change.
 
-**[Notify](https://github.com/EduardoSDV/web-02-notify)** · Python, Flask, SQLAlchemy, SQLite<br>
-A notes app I started in high school. Notes are private to each account, and the tests check things like one user trying to reach another's note.
+**[Notify](https://github.com/EduardoSDV/web-02-notify)** · Python, Flask, Whisper, JavaScript · [try the demo](https://eduardosdv.github.io/web-02-notify/)<br>
+Lecture notes that remember what was said. It records, writes the transcript on your own laptop, and links each note to the moment it was about. I started it in high school.
 
 **[Math Master](https://github.com/EduardoSDV/math-master)** · Python, Django, SymPy, Plotly<br>
 Solves equations, calculus and limits, and draws graphs. Typed math goes through a parser that never runs it as code, and the tests try to break that.
